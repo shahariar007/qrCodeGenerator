@@ -1,0 +1,10 @@
+Package: qr-api
+Version: 1.0.8
+Section: web
+Priority: optional
+Architecture: amd64
+Maintainer: Mortuza Shahariar mortuza.dev
+Depends: python3,python3-venv
+Description: FastAPI QR Code Generator Service
+ QR code generation API built with FastAPI.
+ 

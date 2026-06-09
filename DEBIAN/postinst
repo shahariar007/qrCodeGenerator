@@ -1,0 +1,15 @@
+#!/bin/bash
+set -e
+
+cd /opt/qr-api
+
+python3 -m venv venv
+./venv/bin/pip install --upgrade pip
+./venv/bin/pip install -r requirements.txt
+
+if command -v systemctl >/dev/null 2>&1; then
+    systemctl daemon-reload
+    systemctl enable --now qr-api.service
+fi
+
+exit 0

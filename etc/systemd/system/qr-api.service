@@ -1,0 +1,14 @@
+[Unit]
+Description=QR API Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/qr-api
+ExecStart=/opt/qr-api/server.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

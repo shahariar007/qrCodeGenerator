@@ -1,0 +1,92 @@
+cp -r /mnt/g/qr-api ~/
+cd ~/qr-api
+sed -i 's/\r$//' ~/qr-api/DEBIAN/control
+sed -i 's/\r$//' ~/qr-api/DEBIAN/postinst
+sed -i 's/\r$//' opt/qr-api/server.sh
+dpkg-deb --build --root-owner-group ~/qr-api
+sudo apt remove --purge python3 python3-venv python3-pip
+sudo apt autoremove --purge
+sudo rm -rf /opt/qr-api
+sudo rm -f /etc/systemd/system/qr-api.service
+sudo systemctl daemon-reload
+sudo apt install ~/qr-api.deb
+systemctl status qr-api
+
+
+
+cp -r /mnt/g/qr-api ~/
+cd ~/qr-api
+
+
+cp -r /mnt/g/qr-api ~/
+cd ~/qr-api
+
+chmod 755 DEBIAN
+chmod 644 DEBIAN/control
+chmod 755 DEBIAN/postinst
+
+dpkg-deb --build ~/qr-api or dpkg-deb --build --root-owner-group ~/qr-api
+
+/home/mortuza-ap/qr-api.deb'
+
+sudo apt install ~/qr-api.deb
+
+#version check 
+dpkg-deb -f ~/qr-api.deb Version
+
+sudo dpkg --remove --force-remove-reinstreq qr-api
+sudo rm -f /var/lib/dpkg/info/qr-api.*
+sudo dpkg --remove --force-remove-reinstreq qr-api
+
+
+
+#remove //
+sudo sed -i 's/\r$//' /var/lib/dpkg/info/qr-api.postinst
+sudo sed -i 's/\r$//' /opt/qr-api/server.sh
+sudo chmod 755 /var/lib/dpkg/info/qr-api.postinst
+check
+ bash -x /opt/qr-api/server.sh
+#befor build
+sed -i 's/\r$//' ~/qr-api/DEBIAN/postinst
+sed -i 's/\r$//' opt/qr-api/server.sh
+
+sudo sed -i 's/\r$//' /var/lib/dpkg/info/qr-api.postinst
+sudo chmod +x /var/lib/dpkg/info/qr-api.postinst
+sudo dpkg --configure -a
+sed -i 's/\r$//' qr-api/DEBIAN/postinst
+#check 
+ 
+
+
+#reco
+sudo dpkg --configure -a
+
+#status
+systemctl status qr-api
+
+
+
+
+
+sudo /opt/qr-api/server.sh
+
+wsl -u mortuza-ap
+
+
+sudo chmod 644 /home/mortuza-ap/qr-api.deb
+
+
+sudo systemctl stop qr-api
+sudo systemctl disable qr-api
+sudo dpkg --purge qr-api
+sudo rm -f /etc/systemd/system/qr-api.service
+sudo systemctl daemon-reload
+rm -rf ~/qr-api
+rm -f ~/qr-api.deb
+
+
+sudo apt remove --purge python3 python3-venv python3-pip
+sudo apt autoremove --purge
+sudo rm -rf /opt/qr-api
+sudo rm -f /etc/systemd/system/qr-api.service
+sudo systemctl daemon-reload
